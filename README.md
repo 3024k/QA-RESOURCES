@@ -51,6 +51,7 @@ Here I'll enlist the books, tutorials, articles or courses I've followed or foll
 	- https://www.youtube.com/watch?v=Jdkrj2lDAEY
 	- [Selenium Tutorial - by toolsqa](https://www.toolsqa.com/selenium-tutorial/)
 	- [Selenium Tutorial – Learn Selenium from Experts](https://intellipaat.com/blog/tutorial/selenium-tutorial/)
+	- [PRACTICE] [GoodDeal - free demo store to practise Selenium and Playwright, with example tests](https://delta-qa.com/playground/)
 	
 4. Kafka
 	- [TUTORIALS] https://www.youtube.com/watch?v=gg-VwXSRnmg&list=PLkz1SCf5iB4enAR00Z46JwY9GGkaS2NON
